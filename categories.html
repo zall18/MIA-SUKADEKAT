@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukadekat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Sukadekat</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="umkm.html">UMKM</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Modern Hero Section -->
+    <section class="hero-section">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center text-white">
+                    <div class="hero-content">
+                        <h1 class="hero-title"><span class="d-block">Kategori</span></h1>
+                        
+                        <div class="search-section mt-5">
+                            <div class="search-card">
+                                <div class="search-header">
+                                    <h3 class="search-title">Jelajahi Sekitarmu</h3>
+                                    <p class="search-subtitle">Temukan restoran, toko, dan layanan terdekat</p>
+                                </div>
+                                <div class="search-body">
+                                    <div class="mb-4">
+                                        <label for="location" class="form-label">Lokasi Anda</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text bg-light border-0">
+                                                <i class="fas fa-map-marker-alt text-muted"></i>
+                                            </span>
+                                            <input type="text" class="form-control" id="location" placeholder="Masukkan lokasi Anda atau gunakan lokasi saat ini" />
+                                            <button class="btn btn-explore text-white" type="button">
+                                                <i class="fas fa-search me-2"></i>Jelajahi
+                                            </button>
+                                        </div>
+                                        <div class="form-text mt-2">
+                                            <i class="fas fa-location-arrow me-1 text-primary"></i>
+                                            <a href="#" class="text-decoration-none">Gunakan lokasi saya saat ini</a>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="row g-3">
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-utensils fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Restoran</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-coffee fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Kafe</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-shopping-bag fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Toko</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-concierge-bell fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Layanan</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section mt-5">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Jelajahi Kategori</h2>
+                    <p class="text-muted">Temukan berbagai jenis tempat dan layanan yang tersedia di sekitar Anda</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Category 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h4 class="category-title">Restoran & Makanan</h4>
+                        <div class="category-count">1.250+ tempat</div>
+                        <p class="category-description">Temukan berbagai pilihan restoran, warung makan, dan tempat kuliner dengan cita rasa terbaik di sekitar Anda.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <h4 class="category-title">Kafe & Minuman</h4>
+                        <div class="category-count">850+ tempat</div>
+                        <p class="category-description">Nikmati suasana nyaman dengan secangkir kopi atau minuman spesial di kafe-kafe terdekat.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <h4 class="category-title">Toko & Retail</h4>
+                        <div class="category-count">2.100+ tempat</div>
+                        <p class="category-description">Temukan berbagai toko retail, butik, dan pusat perbelanjaan untuk kebutuhan sehari-hari Anda.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <h4 class="category-title">Layanan & Jasa</h4>
+                        <div class="category-count">1.750+ tempat</div>
+                        <p class="category-description">Butuh bantuan? Temukan berbagai layanan jasa seperti laundry, servis elektronik, dan lainnya.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4 class="category-title">Kesehatan & Kecantikan</h4>
+                        <div class="category-count">920+ tempat</div>
+                        <p class="category-description">Klinik, apotek, salon, dan spa untuk menjaga kesehatan dan penampilan Anda tetap optimal.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h4 class="category-title">Olahraga & Rekreasi</h4>
+                        <div class="category-count">680+ tempat</div>
+                        <p class="category-description">Gym, lapangan olahraga, tempat wisata, dan area rekreasi untuk mengisi waktu luang Anda.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 7 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4 class="category-title">Pendidikan & Kursus</h4>
+                        <div class="category-count">540+ tempat</div>
+                        <p class="category-description">Tempat kursus, bimbingan belajar, dan lembaga pendidikan untuk meningkatkan keterampilan Anda.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 8 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h4 class="category-title">Otomotif & Transportasi</h4>
+                        <div class="category-count">890+ tempat</div>
+                        <p class="category-description">Bengkel, cuci mobil, rental kendaraan, dan berbagai layanan transportasi lainnya.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+                
+                <!-- Category 9 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card p-4">
+                        <div class="category-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h4 class="category-title">Properti & Konstruksi</h4>
+                        <div class="category-count">430+ tempat</div>
+                        <p class="category-description">Developer, kontraktor, toko material bangunan, dan jasa properti untuk kebutuhan rumah Anda.</p>
+                        <button class="btn btn-category">Jelajahi</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-list me-2"></i>Lihat Semua Kategori
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Sukadekat</h5>
+                    <p>Temukan tempat terdekat dengan ulasan terpercaya. Butuh yang cepat? Sukadekat!</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>Tautan</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Beranda</a></li>
+                        <li><a href="#">Kategori</a></li>
+                        <li><a href="#">UMKM</a></li>
+                        <li><a href="#">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Kategori Populer</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Restoran</a></li>
+                        <li><a href="#">Kafe</a></li>
+                        <li><a href="#">Toko</a></li>
+                        <li><a href="#">Layanan</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Ikuti Kami</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2023 Sukadekat. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+                document.querySelectorAll('.category-pill').forEach(pill => {
+            pill.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            pill.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+            
+            pill.addEventListener('click', function() {
+                // Add active state
+                document.querySelectorAll('.category-pill').forEach(p => {
+                    p.classList.remove('border-primary');
+                    p.style.backgroundColor = 'white';
+                });
+                
+                this.classList.add('border-primary');
+                this.style.backgroundColor = '#f8f9fa';
+            });
+        });
+        
+        // Simple animation for category pills
+        document.querySelectorAll('.category-pill').forEach(pill => {
+            pill.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            pill.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+            
+            pill.addEventListener('click', function() {
+                // Add active state
+                document.querySelectorAll('.category-pill').forEach(p => {
+                    p.classList.remove('border-primary');
+                    p.style.backgroundColor = 'white';
+                });
+                
+                this.classList.add('border-primary');
+                this.style.backgroundColor = '#f8f9fa';
+            });
+        });
+        
+        // Auto-detect location
+        document.querySelector('.form-text a').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('location').value = 'Mendeteksi lokasi...';
+            
+            // Simulate location detection
+            setTimeout(() => {
+                document.getElementById('location').value = 'Jakarta, Indonesia';
+            }, 1500);
+        });
+    </script>
+</body>
+</html>

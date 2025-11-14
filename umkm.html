@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukadekat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Sukadekat</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="umkm.html">UMKM</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Modern Hero Section -->
+    <section class="hero-section">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center text-white">
+                    <div class="hero-content">
+                        <h1 class="hero-title">UMKM <span class="d-block">Disekitarmu!</span></h1>
+                        
+                        <div class="search-section mt-5">
+                            <div class="search-card">
+                                <div class="search-header">
+                                    <h3 class="search-title">Jelajahi Sekitarmu</h3>
+                                    <p class="search-subtitle">Temukan restoran, toko, dan layanan terdekat</p>
+                                </div>
+                                <div class="search-body">
+                                    <div class="mb-4">
+                                        <label for="location" class="form-label">Lokasi Anda</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text bg-light border-0">
+                                                <i class="fas fa-map-marker-alt text-muted"></i>
+                                            </span>
+                                            <input type="text" class="form-control" id="location" placeholder="Masukkan lokasi Anda atau gunakan lokasi saat ini" />
+                                            <button class="btn btn-explore text-white" type="button">
+                                                <i class="fas fa-search me-2"></i>Jelajahi
+                                            </button>
+                                        </div>
+                                        <div class="form-text mt-2">
+                                            <i class="fas fa-location-arrow me-1 text-primary"></i>
+                                            <a href="#" class="text-decoration-none">Gunakan lokasi saya saat ini</a>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="row g-3">
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-utensils fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Restoran</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-coffee fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Kafe</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-shopping-bag fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Toko</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-concierge-bell fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Layanan</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- UMKM Section -->
+    <section class="umkm-section">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">UMKM Terdekat</h2>
+                    <p class="text-muted">Temukan dan dukung usaha mikro, kecil, dan menengah di sekitar lokasi Anda</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- UMKM 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="umkm-card">
+                        <div class="umkm-badge">Terlaris</div>
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Kedai Kopi Bahagia" class="umkm-image">
+                        <div class="umkm-content">
+                            <h4 class="umkm-title">Kedai Kopi Bahagia</h4>
+                            <div class="umkm-category">Kafe & Minuman</div>
+                            <p class="umkm-description">Kedai kopi cozy dengan biji kopi pilihan dari berbagai daerah di Indonesia. Tempat yang nyaman untuk bekerja atau bersantai.</p>
+                            <div class="umkm-meta">
+                                <div class="umkm-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>4.7 (128)</span>
+                                </div>
+                                <div class="umkm-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>1.2 km</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-umkm">Kunjungi Profil</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UMKM 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="umkm-card">
+                        <div class="umkm-badge">Baru</div>
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Toko Roti Enak" class="umkm-image">
+                        <div class="umkm-content">
+                            <h4 class="umkm-title">Toko Roti Enak</h4>
+                            <div class="umkm-category">Makanan & Kue</div>
+                            <p class="umkm-description">Roti dan kue segar langsung dari oven setiap pagi. Menggunakan bahan-bahan premium untuk rasa terbaik.</p>
+                            <div class="umkm-meta">
+                                <div class="umkm-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span>4.2 (89)</span>
+                                </div>
+                                <div class="umkm-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>0.8 km</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-umkm">Kunjungi Profil</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UMKM 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="umkm-card">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Bengkel Jaya Motor" class="umkm-image">
+                        <div class="umkm-content">
+                            <h4 class="umkm-title">Bengkel Jaya Motor</h4>
+                            <div class="umkm-category">Otomotif & Servis</div>
+                            <p class="umkm-description">Bengkel terpercaya dengan teknisi berpengalaman. Melayani servis ringan hingga berat untuk semua jenis motor.</p>
+                            <div class="umkm-meta">
+                                <div class="umkm-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span>4.9 (156)</span>
+                                </div>
+                                <div class="umkm-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>2.1 km</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-umkm">Kunjungi Profil</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UMKM 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="umkm-card">
+                        <div class="umkm-badge">Populer</div>
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Salon Cantik" class="umkm-image">
+                        <div class="umkm-content">
+                            <h4 class="umkm-title">Salon Cantik</h4>
+                            <div class="umkm-category">Kecantikan</div>
+                            <p class="umkm-description">Salon dengan treatment terkini dan produk berkualitas. Spesialis perawatan rambut dan kulit dengan hasil memuaskan.</p>
+                            <div class="umkm-meta">
+                                <div class="umkm-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>4.6 (203)</span>
+                                </div>
+                                <div class="umkm-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>1.5 km</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-umkm">Kunjungi Profil</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UMKM 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="umkm-card">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Warung Nusantara" class="umkm-image">
+                        <div class="umkm-content">
+                            <h4 class="umkm-title">Warung Nusantara</h4>
+                            <div class="umkm-category">Restoran</div>
+                            <p class="umkm-description">Menyajikan masakan tradisional Indonesia dengan cita rasa autentik. Tempat makan keluarga dengan harga terjangkau.</p>
+                            <div class="umkm-meta">
+                                <div class="umkm-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span>4.3 (167)</span>
+                                </div>
+                                <div class="umkm-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>0.5 km</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-umkm">Kunjungi Profil</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UMKM 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="umkm-card">
+                        <div class="umkm-badge">Diskon</div>
+                        <img src="https://images.unsplash.com/photo-1563013546-77cf55ff5e0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Laundry Kilat" class="umkm-image">
+                        <div class="umkm-content">
+                            <h4 class="umkm-title">Laundry Kilat</h4>
+                            <div class="umkm-category">Laundry & Kebersihan</div>
+                            <p class="umkm-description">Layanan laundry cepat dengan hasil bersih dan wangi. Tersedia layanan express 3 jam selesai untuk kebutuhan mendesak.</p>
+                            <div class="umkm-meta">
+                                <div class="umkm-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>4.5 (98)</span>
+                                </div>
+                                <div class="umkm-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>1.8 km</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-umkm">Kunjungi Profil</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-store me-2"></i>Lihat Semua UMKM
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Sukadekat</h5>
+                    <p>Temukan tempat terdekat dengan ulasan terpercaya. Butuh yang cepat? Sukadekat!</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>Tautan</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Beranda</a></li>
+                        <li><a href="#">Kategori</a></li>
+                        <li><a href="#">UMKM</a></li>
+                        <li><a href="#">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Kategori Populer</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Restoran</a></li>
+                        <li><a href="#">Kafe</a></li>
+                        <li><a href="#">Toko</a></li>
+                        <li><a href="#">Layanan</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Ikuti Kami</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2023 Sukadekat. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('.category-pill').forEach(pill => {
+            pill.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            pill.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+            
+            pill.addEventListener('click', function() {
+                // Add active state
+                document.querySelectorAll('.category-pill').forEach(p => {
+                    p.classList.remove('border-primary');
+                    p.style.backgroundColor = 'white';
+                });
+                
+                this.classList.add('border-primary');
+                this.style.backgroundColor = '#f8f9fa';
+            });
+        });
+        // Simple animation for category pills
+        document.querySelectorAll('.category-pill').forEach(pill => {
+            pill.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            pill.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+            
+            pill.addEventListener('click', function() {
+                // Add active state
+                document.querySelectorAll('.category-pill').forEach(p => {
+                    p.classList.remove('border-primary');
+                    p.style.backgroundColor = 'white';
+                });
+                
+                this.classList.add('border-primary');
+                this.style.backgroundColor = '#f8f9fa';
+            });
+        });
+          // UMKM card interaction
+        document.querySelectorAll('.btn-umkm').forEach(button => {
+            button.addEventListener('click', function() {
+                const umkmTitle = this.closest('.umkm-card').querySelector('.umkm-title').textContent;
+                alert(`Membuka profil UMKM: ${umkmTitle}`);
+            });
+        });
+        
+        // Auto-detect location
+        document.querySelector('.form-text a').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('location').value = 'Mendeteksi lokasi...';
+            
+            // Simulate location detection
+            setTimeout(() => {
+                document.getElementById('location').value = 'Jakarta, Indonesia';
+            }, 1500);
+        });
+    </script>
+</body>
+</html>

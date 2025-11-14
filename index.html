@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukadekat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Sukadekat</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="umkm.html">UMKM</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Modern Hero Section -->
+    <section class="hero-section">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center text-white">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Butuh yang cepat? <span class="d-block">Sukadekat!</span></h1>
+                        <p class="hero-subtitle">Temukan tempat terdekat dengan ulasan terpercaya dari komunitas lokal. Jelajahi rekomendasi terbaik di sekitar Anda.</p>
+                        
+                        <div class="search-section mt-5">
+                            <div class="search-card">
+                                <div class="search-header">
+                                    <h3 class="search-title">Jelajahi Sekitarmu</h3>
+                                    <p class="search-subtitle">Temukan restoran, toko, dan layanan terdekat</p>
+                                </div>
+                                <div class="search-body">
+                                    <div class="mb-4">
+                                        <label for="location" class="form-label">Lokasi Anda</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text bg-light border-0">
+                                                <i class="fas fa-map-marker-alt text-muted"></i>
+                                            </span>
+                                            <input type="text" class="form-control" id="location" placeholder="Masukkan lokasi Anda atau gunakan lokasi saat ini" />
+                                            <button class="btn btn-explore text-white" type="button">
+                                                <i class="fas fa-search me-2"></i>Jelajahi
+                                            </button>
+                                        </div>
+                                        <div class="form-text mt-2">
+                                            <i class="fas fa-location-arrow me-1 text-primary"></i>
+                                            <a href="#" class="text-decoration-none">Gunakan lokasi saya saat ini</a>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="row g-3">
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-utensils fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Restoran</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-coffee fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Kafe</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-shopping-bag fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Toko</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div class="category-pill text-center p-3 rounded-3 border">
+                                                <i class="fas fa-concierge-bell fa-lg text-primary mb-2"></i>
+                                                <div class="small fw-semibold">Layanan</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="row">
+                        <div class="col-md-4 stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Tempat Terdaftar</div>
+                        </div>
+                        <div class="col-md-4 stat-item">
+                            <div class="stat-number">200K+</div>
+                            <div class="stat-label">Ulasan Terpercaya</div>
+                        </div>
+                        <div class="col-md-4 stat-item">
+                            <div class="stat-number">15K+</div>
+                            <div class="stat-label">Pengguna Aktif</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <!-- Main Content -->
+    <main class="container mt-5 pt-4">
+        <h2 class="section-title">Postingan UMKM Terbaru</h2>
+        
+        <div class="row g-4 justify-content-center">
+            <!-- Post 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d" class="profile-img" alt="Profile 1">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Kedai Kopi Bahagia</h6>
+                                <small class="post-time">2 jam yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Kafe & Minuman</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" class="card-img-top" alt="Post 1" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Menu Baru: Cold Brew Special!</h5>
+                            <p class="card-text">Hai pelanggan setia! Kami dengan bangga mempersembahkan menu terbaru kami: Cold Brew Special. Dibuat dengan biji kopi pilihan yang direndam selama 18 jam untuk rasa yang lebih dalam dan aroma yang khas.</p>
+                            <a href="detail.html" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Merdeka No. 123, Jakarta Pusat</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-tag me-1"></i>
+                                <span class="fw-semibold">Promo: </span>
+                                <span class="text-success">Diskon 20% untuk pembelian pertama</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>42</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>15</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>8</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Post 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786" class="profile-img" alt="Profile 2">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Toko Roti Enak</h6>
+                                <small class="post-time">5 jam yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Makanan & Kue</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" class="card-img-top" alt="Post 2" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Roti Fresh dari Oven Setiap Pagi!</h5>
+                            <p class="card-text">Selamat pagi! Seperti biasa, roti dan kue segar kami sudah keluar dari oven dan siap menemani sarapan Anda. Jangan lewatkan croissant almond spesial hari ini.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Mangga Besar No. 45, Jakarta Barat</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-clock me-1"></i>
+                                <span class="fw-semibold">Buka: </span>
+                                <span>06.00 - 20.00 WIB</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>67</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>23</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>12</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Post 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e" class="profile-img" alt="Profile 3">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Bengkel Jaya Motor</h6>
+                                <small class="post-time">1 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Otomotif & Servis</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1603712607223-2dee521103e4" class="card-img-top" alt="Post 3" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Servis Gratis Ganti Oli untuk 10 Pelanggan Pertama!</h5>
+                            <p class="card-text">Hai para bikers! Dalam rangka ulang tahun kami yang ke-5, kami memberikan servis gratis ganti oli untuk 10 pelanggan pertama yang datang hari ini.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Pahlawan No. 78, Jakarta Selatan</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-gift me-1"></i>
+                                <span class="fw-semibold">Spesial: </span>
+                                <span class="text-success">Servis gratis + diskon 30% sparepart</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>89</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>31</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>17</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1519244703995-f4e0f30006d5" class="profile-img" alt="Profile 4">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Salon Cantik</h6>
+                                <small class="post-time">1 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Kecantikan</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035" class="card-img-top" alt="Post 4" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Treatment Rambut Baru dengan Teknologi Korea</h5>
+                            <p class="card-text">Perkenalkan treatment rambut terbaru kami dengan teknologi dari Korea! Dapatkan rambut lebih sehat dan berkilau hanya dalam satu kali treatment.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Sudirman No. 56, Jakarta Selatan</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-tag me-1"></i>
+                                <span class="fw-semibold">Promo: </span>
+                                <span class="text-success">Gratis hair spa untuk 5 customer pertama</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>54</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>18</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>9</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a" class="profile-img" alt="Profile 5">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Warung Nusantara</h6>
+                                <small class="post-time">2 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Restoran</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" class="card-img-top" alt="Post 5" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Menu Spesial Akhir Pekan - Rendang Daging Sapi</h5>
+                            <p class="card-text">Akhir pekan spesial dengan menu andalan kami: Rendang Daging Sapi asli Padang. Dimasak dengan rempah pilihan selama 6 jam untuk cita rasa yang autentik.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Melawai No. 23, Jakarta Selatan</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-clock me-1"></i>
+                                <span class="fw-semibold">Spesial: </span>
+                                <span class="text-success">Hanya tersedia Jumat-Minggu</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>112</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>45</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>22</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a" class="profile-img" alt="Profile 6">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Toko Buku Ilmu</h6>
+                                <small class="post-time">2 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Toko Buku</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570" class="card-img-top" alt="Post 6" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Buku Baru Sudah Datang! Koleksi Terbaru 2024</h5>
+                            <p class="card-text">Koleksi buku terbaru sudah sampai! Dapatkan buku-buku bestseller internasional dan lokal dengan harga spesial untuk member kami.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Mall Pondok Indah Lt. 2, Jakarta Selatan</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-tag me-1"></i>
+                                <span class="fw-semibold">Diskon: </span>
+                                <span class="text-success">20% untuk semua buku baru</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>78</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>32</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>14</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 7 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" class="profile-img" alt="Profile 7">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Butik Modern</h6>
+                                <small class="post-time">3 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Fashion</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050" class="card-img-top" alt="Post 7" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Koleksi Musim Panas 2024 Sudah Tiba!</h5>
+                            <p class="card-text">Temukan gaya terbaru untuk musim panas dengan koleksi eksklusif kami. Warna-warna cerah dan bahan yang nyaman untuk aktivitas sehari-hari.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Plaza Senayan Lt. 3, Jakarta Pusat</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-tag me-1"></i>
+                                <span class="fw-semibold">Sale: </span>
+                                <span class="text-success">Buy 2 Get 1 Free untuk item terpilih</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>134</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>67</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>28</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 8 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" class="profile-img" alt="Profile 8">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Fitness Center</h6>
+                                <small class="post-time">4 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Olahraga & Kesehatan</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48" class="card-img-top" alt="Post 8" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Kelas Baru: Yoga untuk Pemula Setiap Senin & Kamis</h5>
+                            <p class="card-text">Buat yang ingin mulai hidup sehat, kami buka kelas yoga untuk pemula dengan instruktur bersertifikat. Gratis trial untuk 10 pendaftar pertama!</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Kemang Raya No. 12, Jakarta Selatan</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-gift me-1"></i>
+                                <span class="fw-semibold">Bonus: </span>
+                                <span class="text-success">Gratis 1 bulan untuk pendaftar bulan ini</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>98</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>41</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>19</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 9 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786" class="profile-img" alt="Profile 9">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Toko Elektronik Maju</h6>
+                                <small class="post-time">5 hari yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Elektronik</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1468436139062-f60a71c5c892" class="card-img-top" alt="Post 9" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Flash Sale! Smart TV 55" Harga Spesial Akhir Bulan</h5>
+                            <p class="card-text">Jangan lewatkan flash sale spesial kami! Smart TV 55" dengan kualitas terbaik dijual dengan harga yang sangat terjangkau. Stok terbatas!</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Mangga Dua Mall Lt. 4, Jakarta Utara</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-bolt me-1"></i>
+                                <span class="fw-semibold">Flash Sale: </span>
+                                <span class="text-success">Hanya 28-30 setiap bulan</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>156</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>73</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>35</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 10 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card post-card h-100">
+                    <div class="card-body p-0">
+                        <div class="profile-section p-3 pb-0">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e" class="profile-img" alt="Profile 10">
+                            <div class="profile-info">
+                                <h6 class="profile-name">Laundry Kilat</h6>
+                                <small class="post-time">1 minggu yang lalu</small>
+                            </div>
+                        </div>
+                        
+                        <span class="category-badge ms-3">Laundry & Kebersihan</span>
+                        
+                        <img src="https://images.unsplash.com/photo-1582735689369-69b25b9b893b" class="card-img-top" alt="Post 10" />
+                        
+                        <div class="p-3">
+                            <h5 class="card-title">Layanan Baru: Express Cleaning 3 Jam Selesai!</h5>
+                            <p class="card-text">Kini hadir layanan express cleaning! Cuci, setrika, dan siap pakai hanya dalam 3 jam. Khusus untuk pakaian sehari-hari dengan berat maksimal 3kg.</p>
+                            <a href="#" class="view-more">Lihat selengkapnya</a>
+                            
+                            <div class="location-info">
+                                <i class="fas fa-map-marker-alt me-1"></i>
+                                <span>Jl. Casablanca No. 89, Jakarta Selatan</span>
+                            </div>
+                            
+                            <div class="rating-stars mt-2">
+                                <i class="fas fa-star me-1"></i>
+                                <span class="fw-semibold">Spesial: </span>
+                                <span class="text-success">Gratis antar-jemput untuk order pertama</span>
+                            </div>
+                            
+                            <div class="reaction-section">
+                                <div class="reaction-icons">
+                                    <div class="reaction-icon">
+                                        <i class="far fa-heart"></i>
+                                        <span>87</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-comment"></i>
+                                        <span>34</span>
+                                    </div>
+                                    <div class="reaction-icon">
+                                        <i class="far fa-share-square"></i>
+                                        <span>16</span>
+                                    </div>
+                                </div>
+                                <div class="reaction-icon">
+                                    <i class="far fa-bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Sukadekat</h5>
+                    <p>Temukan tempat terdekat dengan ulasan terpercaya. Butuh yang cepat? Sukadekat!</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>Tautan</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Beranda</a></li>
+                        <li><a href="#">Kategori</a></li>
+                        <li><a href="#">UMKM</a></li>
+                        <li><a href="#">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Kategori Populer</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Restoran</a></li>
+                        <li><a href="#">Kafe</a></li>
+                        <li><a href="#">Toko</a></li>
+                        <li><a href="#">Layanan</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Ikuti Kami</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2023 Sukadekat. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple interaction for reaction buttons
+        document.querySelectorAll('.reaction-icon').forEach(icon => {
+            icon.addEventListener('click', function() {
+                if (this.classList.contains('fa-heart') || 
+                    this.classList.contains('fa-comment') || 
+                    this.classList.contains('fa-share-square')) {
+                    this.classList.toggle('active');
+                    
+                    // Increment count on click
+                    const countSpan = this.querySelector('span');
+                    if (countSpan) {
+                        if (this.classList.contains('active')) {
+                            countSpan.textContent = parseInt(countSpan.textContent) + 1;
+                        } else {
+                            countSpan.textContent = parseInt(countSpan.textContent) - 1;
+                        }
+                    }
+                } else if (this.classList.contains('fa-bookmark')) {
+                    this.classList.toggle('fas');
+                    this.classList.toggle('far');
+                }
+            });
+        });
+        
+        // Simple animation for category pills
+        document.querySelectorAll('.category-pill').forEach(pill => {
+            pill.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            pill.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+            
+            pill.addEventListener('click', function() {
+                // Add active state
+                document.querySelectorAll('.category-pill').forEach(p => {
+                    p.classList.remove('border-primary');
+                    p.style.backgroundColor = 'white';
+                });
+                
+                this.classList.add('border-primary');
+                this.style.backgroundColor = '#f8f9fa';
+            });
+        });
+        
+        // Auto-detect location
+        document.querySelector('.form-text a').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('location').value = 'Mendeteksi lokasi...';
+            
+            // Simulate location detection
+            setTimeout(() => {
+                document.getElementById('location').value = 'Jakarta, Indonesia';
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
